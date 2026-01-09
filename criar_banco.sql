@@ -1,0 +1,2 @@
+CREATE DATABASE Loja;
+USE Loja;
