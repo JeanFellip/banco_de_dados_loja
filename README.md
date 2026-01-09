@@ -67,7 +67,7 @@ Os scripts do projeto estão organizados da seguinte forma:
 
 Consulta da view de contas não pagas em execução no MySQL Workbench:
 
-![View contas não pagas](screenshots/view_contas_nao_pagas.png)
+![View contas não pagas](screenshots/view contas nao pagas.png)
 
 ---
 
@@ -81,3 +81,4 @@ Este projeto possui finalidade educacional e foi desenvolvido com foco no aprend
 
 Jean Fellipe Constantino Gonçalves  
 Curso: Análise e Desenvolvimento de Sistemas
+
